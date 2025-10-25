@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hunter × Hunter (1999) – Season 1 Viewer</title>
+  <style>
+    body { background: #111; color: #fff; font-family: Arial, sans-serif; text-align:center; padding:20px; }
+    select, iframe, .download-btn, .back-btn {
+      display: block; margin:10px auto; border-radius:6px;
+    }
+    select { padding:8px; font-size:16px; width:100%; max-width:400px; }
+    iframe { width:100%; max-width:800px; height:450px; border:none; }
+    .download-btn, .back-btn { padding:10px 20px; text-decoration:none; font-weight:bold; color:#fff; }
+    .download-btn { background:#1f8ef1; }
+    .download-btn:hover { background:#0f6dc2; }
+    .back-btn { background:#f72585; }
+    .back-btn:hover { background:#d61d6e; }
+  </style>
+</head>
+<body>
+  <h1>Hunter × Hunter (1999) – Season 1 Viewer</h1>
+
+  <select id="epSelect" onchange="updateEpisode()">
+    <option value="01">Episode 1</option>
+    <option value="02">Episode 2</option>
+    <option value="03">Episode 3</option>
+    <option value="04">Episode 4</option>
+    <option value="05">Episode 5</option>
+    <option value="06">Episode 6</option>
+    <option value="07">Episode 7</option>
+    <option value="08">Episode 8</option>
+    <option value="09">Episode 9</option>
+    <option value="10">Episode 10</option>
+    <!-- Add up to Episode 62 if desired -->
+  </select>
+
+  <iframe id="player"
+    src="https://archive.org/embed/judas-hunter-x-hunter-1999-s-01-e-57"
+    allowfullscreen>
+  </iframe>
+
+  <a id="downloadBtn"
+     class="download-btn"
+     href="https://archive.org/download/judas-hunter-x-hunter-1999-s-01-e-57/judas-hunter-x-hunter-1999-s-01-e-57.mp4"
+     download>
+    Download Episode 57 (Public Domain)
+  </a>
+
+  <a href="index.html" class="back-btn">⬅ Back to Homepage</a>
+
+  <script>
+    function updateEpisode() {
+      var ep = document.getElementById('epSelect').value;
+      var id = 'judas-hunter-x-hunter-1999-s-01-e-' + ep;
+      var url = 'https://archive.org/embed/' + id;
+      document.getElementById('player').src = url;
+      document.getElementById('downloadBtn').href =
+        'https://archive.org/download/' + id + '/' + id + '.mp4';
+      document.getElementById('downloadBtn').textContent =
+        'Download Episode ' + parseInt(ep) + ' (MP4)';
+    }
+  </script>
+</body>
+</html>

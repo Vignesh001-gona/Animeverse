@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .loader1 {
+      margin-left:650px;
+      margin-top: 30px;
+      height:60px;
+      width:60px;
+      border-radius: 50%;
+      border: 6px solid rgb(7, 1, 1) ;
+      border-top-color:red ;
+      animation: rotate 1s infinite;
+    }
+    @keyframes rotate {
+      100%{
+        rotate: 360deg;
+      }
+    }
+        </style>
+        <link rel="stylesheet" href="okkatsu.css">        
+</head>
+<body>
+    <p><b>ANIMEVERSE</b></p>
+    <div class="loader"></div>
+    <div class="loader1"></div>
+    <script>
+        setTimeout(function(){
+            window.location.href="gojo.html";
+        },5000);
+        
+    </script>
+</body>
+</html>

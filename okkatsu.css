@@ -1,0 +1,23 @@
+body {
+   background-color: black;
+   background-image: url(" https://i.pinimg.com/736x/79/07/5d/79075d5a8667cafe0845b3333cc42ebc.jpg");
+   background-size: 100%;
+}
+p{; 
+  font-size: 150px;
+  color: red;
+  font-family:  sans-serif;
+  text-align: center;
+}
+.loader{
+   height: 4px;
+   width: 0px;
+   background-color: red;
+   border-top: 2px solid black;
+   margin: 0 auto;
+   animation: load 2s ease-in-out forwards;
+   position: relative; top: -140px;
+}
+ @keyframes load {
+  to{ width: 60%;}
+ }
